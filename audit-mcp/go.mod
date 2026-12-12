@@ -1,6 +1,6 @@
 module github.com/skaphos/wake-audit-mcp
 
-go 1.26.12
+go 1.27.5
 
 require (
 	github.com/google/go-github/v82 v82.0.0

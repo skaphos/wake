@@ -1,6 +1,6 @@
 module github.com/skaphos/wake-cli
 
-go 1.26.12
+go 1.27.5
 
 require (
 	github.com/atotto/clipboard v0.1.4
