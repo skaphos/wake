@@ -37,12 +37,12 @@ jobs:
 
       # The steps below run only when a release PR was just merged, i.e.
       # release-please created a new tag + GitHub release this run.
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         if: ${{ steps.release.outputs.release_created }}
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         if: ${{ steps.release.outputs.release_created }}
         with:
           go-version-file: go.mod
