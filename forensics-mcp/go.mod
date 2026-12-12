@@ -1,6 +1,6 @@
 module github.com/skaphos/wake-forensics-mcp
 
-go 1.26.4
+go 1.26.12
 
 replace github.com/skaphos/wake-core => ../core
 
