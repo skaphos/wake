@@ -21,7 +21,7 @@ vars:
   MODULES: core cli events-mcp forensics-mcp audit-mcp
   # Analysis tools, pinned and resolved on demand via `go run`. golangci-lint
   # bundles staticcheck, govet, errcheck, unused, ineffassign, and more.
-  GOLANGCI: github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.12.2
+  GOLANGCI: github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0
   GOVULNCHECK: golang.org/x/vuln/cmd/govulncheck@v1.4.0
 
 tasks:
