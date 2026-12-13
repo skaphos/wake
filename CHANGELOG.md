@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/skaphos/wake/compare/v0.1.0...v0.1.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.26.12 and update dependencies for the December 2026 security release ([#86](https://github.com/skaphos/wake/issues/86)) ([77e9478](https://github.com/skaphos/wake/commit/77e947819da89d5755b3479194d4ed6b06638edd))
+
 ## 0.1.0 (2026-06-22)
 
 
